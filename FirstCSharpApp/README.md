@@ -38,3 +38,16 @@ Open PowerShell in the application directory:
 ```powershell
 cd FirstCSharpApp
 dotnet run
+
+## Development Progress
+
+### Week 1 — Day 1
+- Installed and configured the development environment.
+- Created the first .NET console application.
+- Implemented basic console input and output.
+
+### Week 1 — Day 2
+- Configured Git.
+- Created a GitHub repository.
+- Published the initial C# project.
+- Established the version-control workflow.
